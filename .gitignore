@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+results_quick/
+*.kicad_prl
+*-backups/
+fp-info-cache
+~$*
+.DS_Store

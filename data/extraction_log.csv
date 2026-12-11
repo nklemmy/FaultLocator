@@ -1,0 +1,173 @@
+archive,member,distance_km,fault_type,resistance_ohm,status,reason
+11.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,11.1,LGF,0.0,valid,
+11.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,11.1,LLF,0.0,valid,
+11.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,11.1,LLG,0.0,valid,
+11.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit Report.xls,11.1,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+11.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,11.1,LGF,10.0,valid,
+11.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,11.1,LLF,10.0,valid,
+11.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,11.1,LLG,10.0,valid,
+11.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit Report.xls,11.1,LLL,10.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+11.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,11.1,LGF,20.0,valid,
+11.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,11.1,LLF,20.0,valid,
+11.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,11.1,LLG,20.0,valid,
+11.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit Report.xls,11.1,LLL,20.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+11.1km.zip,30 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,11.1,LGF,30.0,valid,
+11.1km.zip,30 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,11.1,LLF,30.0,valid,
+11.1km.zip,30 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,11.1,LLG,30.0,valid,
+11.1km.zip,30 ohms/Untitled.SA2S - Short-Circuit Report.xls,11.1,LLL,30.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+11.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,11.1,LGF,40.0,valid,
+11.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,11.1,LLF,40.0,valid,
+11.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,11.1,LLG,40.0,valid,
+11.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit Report.xls,11.1,LLL,40.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+11.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,11.1,LGF,5.0,valid,
+11.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,11.1,LLF,5.0,valid,
+11.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,11.1,LLG,5.0,valid,
+11.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit Report.xls,11.1,LLL,5.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+11.1km.zip,50 ohmd/Untitled.SA2S - Short-Circuit LG Report.xls,11.1,LGF,50.0,valid,
+11.1km.zip,50 ohmd/Untitled.SA2S - Short-Circuit LL Report.xls,11.1,LLF,50.0,valid,
+11.1km.zip,50 ohmd/Untitled.SA2S - Short-Circuit LLG Report.xls,11.1,LLG,50.0,valid,
+11.1km.zip,50 ohmd/Untitled.SA2S - Short-Circuit Report.xls,11.1,LLL,50.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,0 ohms/Short Circuit.SA2S - Short-Circuit Report (0 ohms).xls,1.1,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,0 ohms/Short Circuit.SA2S - Short-Circuit Report 25.1.xls,1.1,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,0 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,1.1,LGF,0.0,valid,
+1100m.zip,0 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,1.1,LLG,0.0,valid,
+1100m.zip,0 ohms/Untitled.SA2S - Short-Circuit Report.xls,1.1,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,10 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,1.1,LGF,10.0,valid,
+1100m.zip,10 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,1.1,LLF,10.0,valid,
+1100m.zip,10 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,1.1,LLG,10.0,valid,
+1100m.zip,10 ohms/Untitled.SA2S - Short-Circuit Report.xls,1.1,LLL,10.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,20 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,1.1,LGF,20.0,valid,
+1100m.zip,20 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,1.1,LLF,20.0,valid,
+1100m.zip,20 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,1.1,LLG,20.0,valid,
+1100m.zip,20 ohms/Untitled.SA2S - Short-Circuit Report.xls,1.1,LLL,20.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,30 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,1.1,LGF,30.0,valid,
+1100m.zip,30 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,1.1,LLF,30.0,valid,
+1100m.zip,30 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,1.1,LLG,30.0,valid,
+1100m.zip,30 ohms/Untitled.SA2S - Short-Circuit Report.xls,1.1,LLL,30.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,40 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,1.1,LGF,40.0,valid,
+1100m.zip,40 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,1.1,LLF,40.0,valid,
+1100m.zip,40 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,1.1,LLG,40.0,valid,
+1100m.zip,40 ohms/Untitled.SA2S - Short-Circuit Report.xls,1.1,LLL,40.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,5 Ohms/Untitled.SA2S - Short-Circuit LG Report.xls,1.1,LGF,5.0,valid,
+1100m.zip,5 Ohms/Untitled.SA2S - Short-Circuit LL Report.xls,1.1,LLF,5.0,valid,
+1100m.zip,5 Ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,1.1,LLG,5.0,valid,
+1100m.zip,5 Ohms/Untitled.SA2S - Short-Circuit Report.xls,1.1,LLL,5.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+1100m.zip,50 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,1.1,LGF,50.0,valid,
+1100m.zip,50 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,1.1,LLF,50.0,valid,
+1100m.zip,50 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,1.1,LLG,50.0,valid,
+1100m.zip,50 ohms/Untitled.SA2S - Short-Circuit Report.xls,1.1,LLL,50.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+110m.zip,,,,,skipped,archive is a copy of another distance (see config.EXCLUDED_ARCHIVES)
+4.1km.zip,0 ohms/Short Circuit.SA2S - Short-Circuit Report 0 ohms.xls,4.1,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+4.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,4.1,LGF,0.0,valid,
+4.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,4.1,LLF,0.0,valid,
+4.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,4.1,LLG,0.0,valid,
+4.1km.zip,0 ohms/Untitled.SA2S - Short-Circuit Report.xls,4.1,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+4.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,4.1,LGF,10.0,valid,
+4.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,4.1,LLF,10.0,valid,
+4.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,4.1,LLG,10.0,valid,
+4.1km.zip,10 ohms/Untitled.SA2S - Short-Circuit Report.xls,4.1,LLL,10.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+4.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,4.1,LGF,20.0,valid,
+4.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,4.1,LLF,20.0,valid,
+4.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,4.1,LLG,20.0,valid,
+4.1km.zip,20 ohms/Untitled.SA2S - Short-Circuit Report.xls,4.1,LLL,20.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+4.1km.zip,30 ohms/Short Circuit.SA2S - Short-Circuit Report 10.xls,4.1,LLL,30.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+4.1km.zip,30 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,4.1,LLF,30.0,valid,
+4.1km.zip,30 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,4.1,LLG,30.0,valid,
+4.1km.zip,30 ohms/Untitled.SA2S - Short-Circuit Report.xls,4.1,LLL,30.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+4.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,4.1,LGF,40.0,valid,
+4.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,4.1,LLF,40.0,valid,
+4.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,4.1,LLG,40.0,valid,
+4.1km.zip,40 ohms/Untitled.SA2S - Short-Circuit Report.xls,4.1,LLL,40.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+4.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,4.1,,,excluded,folder duplicates another resistance folder (see config.EXCLUDED_FOLDERS)
+4.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,4.1,,,excluded,folder duplicates another resistance folder (see config.EXCLUDED_FOLDERS)
+4.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,4.1,,,excluded,folder duplicates another resistance folder (see config.EXCLUDED_FOLDERS)
+4.1km.zip,5 ohms/Untitled.SA2S - Short-Circuit Report.xls,4.1,,,excluded,folder duplicates another resistance folder (see config.EXCLUDED_FOLDERS)
+4.1km.zip,50 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,4.1,LGF,50.0,valid,
+4.1km.zip,50 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,4.1,LLF,50.0,valid,
+4.1km.zip,50 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,4.1,LLG,50.0,valid,
+4.1km.zip,50 ohms/Untitled.SA2S - Short-Circuit Report.xls,4.1,LLL,50.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+7.3km.zip,0 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,7.3,LGF,0.0,valid,
+7.3km.zip,0 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,7.3,LLF,0.0,valid,
+7.3km.zip,0 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,7.3,LLG,0.0,valid,
+7.3km.zip,0 ohms/Untitled.SA2S - Short-Circuit Report.xls,7.3,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+7.3km.zip,10 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,7.3,LGF,10.0,valid,
+7.3km.zip,10 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,7.3,LLF,10.0,valid,
+7.3km.zip,10 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,7.3,LLG,10.0,valid,
+7.3km.zip,10 ohms/Untitled.SA2S - Short-Circuit Report.xls,7.3,LLL,10.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+7.3km.zip,20 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,7.3,LGF,20.0,valid,
+7.3km.zip,20 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,7.3,LLF,20.0,valid,
+7.3km.zip,20 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,7.3,LLG,20.0,valid,
+7.3km.zip,20 ohms/Untitled.SA2S - Short-Circuit Report.xls,7.3,LLL,20.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+7.3km.zip,30 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,7.3,LGF,30.0,valid,
+7.3km.zip,30 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,7.3,LLF,30.0,valid,
+7.3km.zip,30 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,7.3,LLG,30.0,valid,
+7.3km.zip,30 ohms/Untitled.SA2S - Short-Circuit Report.xls,7.3,LLL,30.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+7.3km.zip,40 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,7.3,LGF,40.0,valid,
+7.3km.zip,40 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,7.3,LLF,40.0,valid,
+7.3km.zip,40 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,7.3,LLG,40.0,valid,
+7.3km.zip,40 ohms/Untitled.SA2S - Short-Circuit Report.xls,7.3,LLL,40.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+7.3km.zip,5 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,7.3,LGF,5.0,valid,
+7.3km.zip,5 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,7.3,LLF,5.0,valid,
+7.3km.zip,5 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,7.3,LLG,5.0,valid,
+7.3km.zip,5 ohms/Untitled.SA2S - Short-Circuit Report.xls,7.3,LLL,5.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+7.3km.zip,50 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,7.3,LGF,50.0,valid,
+7.3km.zip,50 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,7.3,LLF,50.0,valid,
+7.3km.zip,50 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,7.3,LLG,50.0,valid,
+7.3km.zip,50 ohms/Untitled.SA2S - Short-Circuit Report.xls,7.3,LLL,50.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,0 ohms/Short Circuit.SA2S - Short-Circuit Report 0 ohms.xls,8.6,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,8.6,LGF,0.0,valid,
+8.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,8.6,LLF,0.0,valid,
+8.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,8.6,LLG,0.0,valid,
+8.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit Report.xls,8.6,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,10 ohms/Short Circuit.SA2S - Short-Circuit Report 10.xls,8.6,LLL,10.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,10 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,8.6,LLF,10.0,valid,
+8.6km.zip,10 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,8.6,LLG,10.0,valid,
+8.6km.zip,10 ohms/Untitled.SA2S - Short-Circuit Report.xls,8.6,LLL,10.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,8.6,LGF,20.0,valid,
+8.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,8.6,LLF,20.0,valid,
+8.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,8.6,LLG,20.0,valid,
+8.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit Report.xls,8.6,LLL,20.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,8.6,LGF,30.0,valid,
+8.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,8.6,LLF,30.0,valid,
+8.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,8.6,LLG,30.0,valid,
+8.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit Report.xls,8.6,LLL,30.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,8.6,LGF,40.0,valid,
+8.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,8.6,LLF,40.0,valid,
+8.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,8.6,LLG,40.0,valid,
+8.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit Report.xls,8.6,LLL,40.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,8.6,LGF,5.0,valid,
+8.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,8.6,LLF,5.0,valid,
+8.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,8.6,LLG,5.0,valid,
+8.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit Report.xls,8.6,LLL,5.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+8.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,8.6,LGF,50.0,valid,
+8.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,8.6,LLF,50.0,valid,
+8.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,8.6,LLG,50.0,valid,
+8.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit Report.xls,8.6,LLL,50.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+9.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,9.6,LGF,0.0,valid,
+9.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,9.6,LLF,0.0,valid,
+9.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,9.6,LLG,0.0,valid,
+9.6km.zip,0 ohms/Untitled.SA2S - Short-Circuit Report.xls,9.6,LLL,0.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+9.6km.zip,10 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,9.6,LGF,10.0,valid,
+9.6km.zip,10 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,9.6,LLF,10.0,valid,
+9.6km.zip,10 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,9.6,LLG,10.0,valid,
+9.6km.zip,10 ohms/Untitled.SA2S - Short-Circuit Report.xls,9.6,LLL,10.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+9.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,9.6,LGF,20.0,valid,
+9.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,9.6,LLF,20.0,valid,
+9.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,9.6,LLG,20.0,valid,
+9.6km.zip,20 ohms/Untitled.SA2S - Short-Circuit Report.xls,9.6,LLL,20.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+9.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,9.6,LGF,30.0,valid,
+9.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,9.6,LLF,30.0,valid,
+9.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,9.6,LLG,30.0,valid,
+9.6km.zip,30 ohms/Untitled.SA2S - Short-Circuit Report.xls,9.6,LLL,30.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+9.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,9.6,LGF,40.0,valid,
+9.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,9.6,LLF,40.0,valid,
+9.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,9.6,LLG,40.0,valid,
+9.6km.zip,40 ohms/Untitled.SA2S - Short-Circuit Report.xls,9.6,LLL,40.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+9.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,9.6,LGF,5.0,valid,
+9.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,9.6,LLF,5.0,valid,
+9.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,9.6,LLG,5.0,valid,
+9.6km.zip,5 ohms/Untitled.SA2S - Short-Circuit Report.xls,9.6,LLL,5.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)
+9.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit LG Report.xls,9.6,LGF,50.0,valid,
+9.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit LL Report.xls,9.6,LLF,50.0,valid,
+9.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit LLG Report.xls,9.6,LLG,50.0,valid,
+9.6km.zip,50 ohms/Untitled.SA2S - Short-Circuit Report.xls,9.6,LLL,50.0,skipped,three-phase report: no fault impedance applied and no phase quantities (analysed by faultloc.lll)

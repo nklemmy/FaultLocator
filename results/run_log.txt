@@ -1,0 +1,268 @@
+Python 3.13.18, numpy 2.5.3, scipy 1.18.1, scikit-learn 1.9.1, pandas 3.0.5; seed 42
+Records: 120  {'LGF': 39, 'LLF': 40, 'LLG': 41}
+
+[1/7] Repeated stratified cross-validation with nested DE tuning
+  cross-validation: task 1 of 150
+  cross-validation: task 2 of 150
+  cross-validation: task 3 of 150
+  cross-validation: task 4 of 150
+  cross-validation: task 5 of 150
+  cross-validation: task 6 of 150
+  cross-validation: task 7 of 150
+  cross-validation: task 8 of 150
+  cross-validation: task 9 of 150
+  cross-validation: task 10 of 150
+  cross-validation: task 11 of 150
+  cross-validation: task 12 of 150
+  cross-validation: task 13 of 150
+  cross-validation: task 14 of 150
+  cross-validation: task 15 of 150
+  cross-validation: task 16 of 150
+  cross-validation: task 17 of 150
+  cross-validation: task 18 of 150
+  cross-validation: task 19 of 150
+  cross-validation: task 20 of 150
+  cross-validation: task 21 of 150
+  cross-validation: task 22 of 150
+  cross-validation: task 23 of 150
+  cross-validation: task 24 of 150
+  cross-validation: task 25 of 150
+  cross-validation: task 26 of 150
+  cross-validation: task 27 of 150
+  cross-validation: task 28 of 150
+  cross-validation: task 29 of 150
+  cross-validation: task 30 of 150
+  cross-validation: task 31 of 150
+  cross-validation: task 32 of 150
+  cross-validation: task 33 of 150
+  cross-validation: task 34 of 150
+  cross-validation: task 35 of 150
+  cross-validation: task 36 of 150
+  cross-validation: task 37 of 150
+  cross-validation: task 38 of 150
+  cross-validation: task 39 of 150
+  cross-validation: task 40 of 150
+  cross-validation: task 41 of 150
+  cross-validation: task 42 of 150
+  cross-validation: task 43 of 150
+  cross-validation: task 44 of 150
+  cross-validation: task 45 of 150
+  cross-validation: task 46 of 150
+  cross-validation: task 47 of 150
+  cross-validation: task 48 of 150
+  cross-validation: task 49 of 150
+  cross-validation: task 50 of 150
+  cross-validation: task 51 of 150
+  cross-validation: task 52 of 150
+  cross-validation: task 53 of 150
+  cross-validation: task 54 of 150
+  cross-validation: task 55 of 150
+  cross-validation: task 56 of 150
+  cross-validation: task 57 of 150
+  cross-validation: task 58 of 150
+  cross-validation: task 59 of 150
+  cross-validation: task 60 of 150
+  cross-validation: task 61 of 150
+  cross-validation: task 62 of 150
+  cross-validation: task 63 of 150
+  cross-validation: task 64 of 150
+  cross-validation: task 65 of 150
+  cross-validation: task 66 of 150
+  cross-validation: task 67 of 150
+  cross-validation: task 68 of 150
+  cross-validation: task 69 of 150
+  cross-validation: task 70 of 150
+  cross-validation: task 71 of 150
+  cross-validation: task 72 of 150
+  cross-validation: task 73 of 150
+  cross-validation: task 74 of 150
+  cross-validation: task 75 of 150
+  cross-validation: task 76 of 150
+  cross-validation: task 77 of 150
+  cross-validation: task 78 of 150
+  cross-validation: task 79 of 150
+  cross-validation: task 80 of 150
+  cross-validation: task 81 of 150
+  cross-validation: task 82 of 150
+  cross-validation: task 83 of 150
+  cross-validation: task 84 of 150
+  cross-validation: task 85 of 150
+  cross-validation: task 86 of 150
+  cross-validation: task 87 of 150
+  cross-validation: task 88 of 150
+  cross-validation: task 89 of 150
+  cross-validation: task 90 of 150
+  cross-validation: task 91 of 150
+  cross-validation: task 92 of 150
+  cross-validation: task 93 of 150
+  cross-validation: task 94 of 150
+  cross-validation: task 95 of 150
+  cross-validation: task 96 of 150
+  cross-validation: task 97 of 150
+  cross-validation: task 98 of 150
+  cross-validation: task 99 of 150
+  cross-validation: task 100 of 150
+  cross-validation: task 101 of 150
+  cross-validation: task 102 of 150
+  cross-validation: task 103 of 150
+  cross-validation: task 104 of 150
+  cross-validation: task 105 of 150
+  cross-validation: task 106 of 150
+  cross-validation: task 107 of 150
+  cross-validation: task 108 of 150
+  cross-validation: task 109 of 150
+  cross-validation: task 110 of 150
+  cross-validation: task 111 of 150
+  cross-validation: task 112 of 150
+  cross-validation: task 113 of 150
+  cross-validation: task 114 of 150
+  cross-validation: task 115 of 150
+  cross-validation: task 116 of 150
+  cross-validation: task 117 of 150
+  cross-validation: task 118 of 150
+  cross-validation: task 119 of 150
+  cross-validation: task 120 of 150
+  cross-validation: task 121 of 150
+  cross-validation: task 122 of 150
+  cross-validation: task 123 of 150
+  cross-validation: task 124 of 150
+  cross-validation: task 125 of 150
+  cross-validation: task 126 of 150
+  cross-validation: task 127 of 150
+  cross-validation: task 128 of 150
+  cross-validation: task 129 of 150
+  cross-validation: task 130 of 150
+  cross-validation: task 131 of 150
+  cross-validation: task 132 of 150
+  cross-validation: task 133 of 150
+  cross-validation: task 134 of 150
+  cross-validation: task 135 of 150
+  cross-validation: task 136 of 150
+  cross-validation: task 137 of 150
+  cross-validation: task 138 of 150
+  cross-validation: task 139 of 150
+  cross-validation: task 140 of 150
+  cross-validation: task 141 of 150
+  cross-validation: task 142 of 150
+  cross-validation: task 143 of 150
+  cross-validation: task 144 of 150
+  cross-validation: task 145 of 150
+  cross-validation: task 146 of 150
+  cross-validation: task 147 of 150
+  cross-validation: task 148 of 150
+  cross-validation: task 149 of 150
+  cross-validation: task 150 of 150
+
+[2/7] Leave-one-distance-out validation
+  leave-one-distance-out: task 1 of 45
+  leave-one-distance-out: task 2 of 45
+  leave-one-distance-out: task 3 of 45
+  leave-one-distance-out: task 4 of 45
+  leave-one-distance-out: task 5 of 45
+  leave-one-distance-out: task 6 of 45
+  leave-one-distance-out: task 7 of 45
+  leave-one-distance-out: task 8 of 45
+  leave-one-distance-out: task 9 of 45
+  leave-one-distance-out: task 10 of 45
+  leave-one-distance-out: task 11 of 45
+  leave-one-distance-out: task 12 of 45
+  leave-one-distance-out: task 13 of 45
+  leave-one-distance-out: task 14 of 45
+  leave-one-distance-out: task 15 of 45
+  leave-one-distance-out: task 16 of 45
+  leave-one-distance-out: task 17 of 45
+  leave-one-distance-out: task 18 of 45
+  leave-one-distance-out: task 19 of 45
+  leave-one-distance-out: task 20 of 45
+  leave-one-distance-out: task 21 of 45
+  leave-one-distance-out: task 22 of 45
+  leave-one-distance-out: task 23 of 45
+  leave-one-distance-out: task 24 of 45
+  leave-one-distance-out: task 25 of 45
+  leave-one-distance-out: task 26 of 45
+  leave-one-distance-out: task 27 of 45
+  leave-one-distance-out: task 28 of 45
+  leave-one-distance-out: task 29 of 45
+  leave-one-distance-out: task 30 of 45
+  leave-one-distance-out: task 31 of 45
+  leave-one-distance-out: task 32 of 45
+  leave-one-distance-out: task 33 of 45
+  leave-one-distance-out: task 34 of 45
+  leave-one-distance-out: task 35 of 45
+  leave-one-distance-out: task 36 of 45
+  leave-one-distance-out: task 37 of 45
+  leave-one-distance-out: task 38 of 45
+  leave-one-distance-out: task 39 of 45
+  leave-one-distance-out: task 40 of 45
+  leave-one-distance-out: task 41 of 45
+  leave-one-distance-out: task 42 of 45
+  leave-one-distance-out: task 43 of 45
+  leave-one-distance-out: task 44 of 45
+  leave-one-distance-out: task 45 of 45
+
+[3/7] Noise robustness, clean training
+  noise robustness (clean training) LGF
+  noise robustness (clean training) LLF
+  noise robustness (clean training) LLG
+
+[4/7] Noise robustness, noise-augmented training
+  noise robustness (augmented training) LGF
+  noise robustness (augmented training) LLF
+  noise robustness (augmented training) LLG
+
+[5/7] Fault type classifier
+
+[6/7] Complete pipeline
+  complete pipeline: fold 1 of 5
+  complete pipeline: fold 2 of 5
+  complete pipeline: fold 3 of 5
+  complete pipeline: fold 4 of 5
+  complete pipeline: fold 5 of 5
+
+Three-phase faults: current spread across resistance folders 0.000000 kA; fit {'slope_ohm_per_km': np.float64(0.5067684871344226), 'intercept_ohm': np.float64(5.353631237476135), 'r2': 0.9890655519387997, 'LOO_RMSE_km': 0.6470053881085384, 'LOO_MaxErr_km': 1.1960788635609365}
+
+[7/7] Figures and tables
+
+Key results, Configuration B
+fault   algo  RMSE_mean  RMSE_sd   R2_mean  coverage
+  LGF     RF   2.230334 0.455476  0.562023       1.0
+  LGF    ANN   3.840867 0.951815 -0.324505       1.0
+  LGF    SVR   0.709151 0.343470  0.946870       1.0
+  LGF TS-FIS   3.453604 0.441735 -0.033029       1.0
+  LGF DE-SVR   0.657737 0.429860  0.949562       1.0
+  LLF     RF   2.031681 0.450652  0.604905       1.0
+  LLF    ANN   2.515422 1.809450  0.156842       1.0
+  LLF    SVR   0.379706 0.184458  0.984147       1.0
+  LLF TS-FIS   3.495882 0.357513 -0.132883       1.0
+  LLF DE-SVR   0.324870 0.191220  0.986976       1.0
+  LLG     RF   0.272528 0.119783  0.992352       1.0
+  LLG    ANN   0.273249 0.067920  0.993028       1.0
+  LLG    SVR   0.409524 0.475767  0.968926       1.0
+  LLG TS-FIS   0.418132 0.407302  0.972230       1.0
+  LLG DE-SVR   0.233429 0.249511  0.990639       1.0
+
+DE-SVR leave-one-distance-out:
+fault config   algo  RMSE_all    R2_all  RMSE_interpolation  R2_interpolation
+  LGF      A DE-SVR  0.546709  0.975012            0.208812          0.988630
+  LGF      B DE-SVR  0.523524  0.977087            0.311506          0.974697
+  LGF      C DE-SVR  0.547691  0.974922            0.269518          0.981058
+  LLF      A DE-SVR  0.527711  0.974769            0.294540          0.978504
+  LLF      B DE-SVR  0.548013  0.972790            0.247916          0.984771
+  LLF      C DE-SVR  0.505824  0.976819            0.215513          0.988492
+  LLG      A DE-SVR  3.574748 -0.096975            0.905605          0.796789
+  LLG      B DE-SVR  3.161154  0.142178            0.977650          0.763170
+  LLG      C DE-SVR  2.641045  0.401234            0.179472          0.992019
+
+Classifier:
+        level  accuracy_mean  accuracy_sd  macro_F1_mean
+        Clean       1.000000     0.000000       1.000000
+CT/VT 1% / 1°       1.000000     0.000000       1.000000
+CT/VT 3% / 2°       0.995833     0.012627       0.995900
+CT/VT 5% / 3°       0.966667     0.034708       0.966809
+    SNR 40 dB       1.000000     0.000000       1.000000
+    SNR 30 dB       0.956667     0.043708       0.956714
+    SNR 20 dB       0.831667     0.056444       0.829422
+
+Pipeline RMSE: 0.524 km, classification accuracy 1.000
+
+Finished in 24.0 minutes. Results in full/
